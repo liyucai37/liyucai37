@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<yCanvas lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>saveText</title>
+    </head>
+    <body>
+        <canvas  id="myCanvas" width="500" height="500" style="border:1px solid blue">
+    Your browser dose not support the canvas element.</canvas>
+    <script>
+        var c=document.getElementById("myCanvas");
+        var cxt=c.getContext("2d");
+        cxt.fillStyle='rgb(0,0,255)';
+        cxt.fillRect(0,0,cxt.canvas.width,cxt.canvas.height);
+        cxt.fillStyle="rgb(0,225,0)";
+        cxt.fillRect(10,20,50,50);
+        window.location=cxt.canvas.toDataURL('image/png');
+    </script>
+</body>
+</html>
